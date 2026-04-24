@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="description" content="MindMate - Ứng dụng hỗ trợ sức khỏe tâm lý, đánh giá tâm lý, bài tập thư giãn và trợ lý AI." />
+    <meta name="theme-color" content="#6366f1" />
+    <title>MindMate - Sức khỏe tâm lý</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" />
+    <script>
+      // Apply dark mode before render to avoid flicker
+      (function() {
+        const saved = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-n_pag9cj.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-C9ap-sfb.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
